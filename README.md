@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">SDoc</h1>
-(https://immyk.cn)[https://immyk.cn]
+(https://immyk.cn) [https://immyk.cn]
 <p align="center"><strong>一个轻量、极速、现代化的中文技术文档站。</strong></p>
 
 <p align="center">
